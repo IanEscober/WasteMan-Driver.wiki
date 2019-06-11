@@ -8,7 +8,7 @@ Install Arduino Sketch if it is not already installed:
 git clone https://github.com/IanEscober/WasteMan-Driver.git
 ```
 2. Open up Arduino Sketch and navigate to `Sketch > Include Library > Add .ZIP Library`. Select the zip file in the root of the directory `WasteMan-Driver-Libs.zip`.
-3. Navigate to where Arduino libraries are installed, usually `C:\Users\{user}\Documents\Arduino\libraries` and open the `Secrets.h` file from `WasteMan-Driver-Libs` folder.
+3. Navigate to where Arduino libraries are installed, usually `C:\Users\{user}\Documents\Arduino\libraries` and open the `Secrets.h` file from the `WasteMan-Driver-Libs` folder.
 4. Edit the `Secrets.h` file with your values and save it. Below is a sample configuration:
 ```c
 struct Secrets {
