@@ -4,7 +4,7 @@ Install Arduino Sketch if it is not already installed:
 
 ## Installation
 1. Clone the repository or download as zip.
-```
+```console
 git clone https://github.com/IanEscober/WasteMan-Driver.git
 ```
 2. Open up Arduino Sketch and navigate to `Sketch > Include Library > Add .ZIP Library`. Select the zip file in the root of the directory `WasteMan-Driver-Libs.zip`.
